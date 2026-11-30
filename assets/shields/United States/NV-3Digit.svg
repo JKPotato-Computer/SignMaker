@@ -1,10 +1,11 @@
-<svg width="22" height="24" preserveAspectRatio="meet" version="1.1" viewBox="-2 -50 22 24" xmlns="http://www.w3.org/2000/svg">
+<svg width="550" height="600" preserveAspectRatio="meet" version="1.1" viewBox="-2 -50 550 600" xmlns="http://www.w3.org/2000/svg">
  <title>Nevada Guide Sign State Route Markers</title>
  <defs>
   <style type="text/css"/>
  </defs>
- <g transform="translate(-86,-26)">
+ <g transform="matrix(25,0,0,25,-2102.1,550)">
   <path d="m103.56 0-19.556-12v-12h22v18a0.611 0.611 0 0 1-1.222 0 1.365 1.365 0 1 0-2.6865 0.342z"/>
   <path d="m102.76-1.0742-18.262-11.206v-11.22h21v17.5a0.111 0.111 0 0 1-0.222 0 1.865 1.865 0 1 0-3.6705 0.4673z" fill="#fff"/>
  </g>
 </svg>
+
